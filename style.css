@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar-brand{
+    font-size: 30px;
+    color: rgb(17, 17, 252);
+    
+}
+.container-fluid{
+    font-size: 25px;
+    color: rgb(3, 2, 10);
+     
+}
+.carousel-caption{
+    color: aliceblue;
+    font-size: 20px;
+}
+.carousel-caption h5{
+    font-size: 50px;
+}
+.banner6{
+    text-align: center;
+    color: rgb(12, 10, 10);
+    font-size: 30px;
+}
+ 
+.card-title{
+    font-size: 40px;
+}
+.card-group{
+    gap: 10px;
+}
+.carousel-inner{
+    transition: 0.5 sec;
+    color: black;
+}
